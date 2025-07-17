@@ -1,9 +1,28 @@
+import { useEffect, useState } from "react";
 import Logo from "../../assets/logo.png";
 import MobiLogo from "../../assets/Menu_icon.svg"
-import { Element, Link } from "react-scroll";
+import { Element, Link, scroller } from "react-scroll";
+import Close from "../../assets/close.svg"
 
 
 export default function Menu() {
+    const [isOpen, setIsOpen] = useState(false)
+
+    const toggleMenu = () => setIsOpen(!isOpen)
+    useEffect(() => {
+        if (window.scrollY === 0) {
+            setTimeout(() => {
+                scroller.scrollTo("Home", {
+                    duration: 500,
+                    delay: 0,
+                    smooth: true,
+                    offset: 1,
+                });
+            }, 100); // 100 միլիվայրկյան ուշացում
+        }
+    }, []);
+
+
     const menuName = [
         {
             id: 1,
@@ -22,8 +41,8 @@ export default function Menu() {
         },
         {
             id: 4,
-            to: "Tesitmonials",
-            li: "Tesitmonials"
+            to: "Testimonials",
+            li: "Testimonials"
         },
         {
             id: 5,
@@ -36,10 +55,10 @@ export default function Menu() {
             li: "Contact Us"
         },
     ];
-
+    
     return (
         <div className=" m-auto">
-            <div className="border-y-2 border-[#556987] fixed w-full p-4">
+            <div className="border-b-2 border-[#556987] fixed w-full px-4 py-3">
                 <div className="flex justify-between items-center max-w-[1440px] m-auto">
                     <img src={Logo} alt="logo" className="w-28 h-13" />
                     <nav className="max-md:hidden">
@@ -61,9 +80,41 @@ export default function Menu() {
                             ))}
                         </ul>
                     </nav>
-                    <div className="md:hidden">
-                        <img src={MobiLogo} alt="mobileIcon" className="w-8 h-8" />
+                    <button onClick={toggleMenu} className="transform transition-transform duration-600 ease-in-out md:hidden">
+                        <img src={MobiLogo} alt="mobileIcon" className="w-8 h-8 cursor-pointer" />
+                    </button>
+                </div>
+            </div>
+            <div>
+                <div
+                    className={`fixed left-0 bottom-0 w-full h-full bg-white z-50 transform transition-transform duration-500 ease-in-out md:hidden ${isOpen ? 'translate-y-0' : 'translate-y-full'
+                        }`}
+                >
+                    <div className="flex justify-end items-center absolute right-5 top-5">
+                        <button onClick={toggleMenu}>
+                            <img src={Close} alt="close" className="w-9 h-9 cursor-pointer" />
+                        </button>
                     </div>
+                    <nav>
+                        <ul className="flex flex-col items-center pt-6">
+                            {menuName.map((e) => (
+                                <li key={e.id} className="border-b w-full text-center">
+                                    <Link
+                                        to={e.to}
+                                        smooth={true}
+                                        spy={true}
+                                        duration={300}
+                                        offset={-29}
+                                        className="cursor-pointer text-[#556987] text-base block pt-8 pb-3 font-medium hover:text-[#138CA1] hover:bg-[#71D3E34D]"
+                                        activeClass="text-[#138CA1] bg-[#71D3E34D]"
+                                        onClick={() => setIsOpen(false)}
+                                    >
+                                        {e.li}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </nav>
                 </div>
             </div>
             <Element name="Home" className="h-120 flex items-center justify-center">
@@ -77,7 +128,7 @@ export default function Menu() {
             <Element name="Services" className="h-120 flex items-center justify-center">
                 <h2 className="text-4xl">Services</h2>
             </Element>
-            <Element name="Tesitmonials" className="h-120 flex items-center justify-center">
+            <Element name="Testimonials" className="h-120 flex items-center justify-center">
                 <h2 className="text-4xl">Tesitmonials</h2>
             </Element>
             <Element name="Why Us" className="h-120 flex items-center justify-center">
@@ -86,6 +137,6 @@ export default function Menu() {
             <Element name="Contact Us" className="h-240 flex items-center justify-center">
                 <h2 className="text-4xl">Contact Us</h2>
             </Element>
-        </div>
+        </div >
     );
 }
