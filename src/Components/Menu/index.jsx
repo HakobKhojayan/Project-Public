@@ -55,7 +55,7 @@ export default function Menu() {
             li: "Contact Us"
         },
     ];
-
+    
     return (
         <div className=" m-auto">
             <div className="border-b-2 border-[#556987] fixed w-full px-4 py-3">
