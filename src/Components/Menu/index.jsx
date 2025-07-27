@@ -3,6 +3,7 @@ import Logo from "../../assets/logo.png";
 import MobiLogo from "../../assets/Menu_icon.svg"
 import { Element, Link, scroller } from "react-scroll";
 import Close from "../../assets/close.svg"
+import Hero from "../Hero";
 
 
 export default function Menu() {
@@ -55,15 +56,15 @@ export default function Menu() {
             li: "Contact Us"
         },
     ];
-    
+
     return (
         <div className=" m-auto">
-            <div className="border-b-2 border-[#556987] fixed w-full px-4 py-3">
-                <div className="flex justify-between items-center max-w-[1440px] m-auto">
+            <div className="border-b-2 border-[#556987] fixed w-full px-4 py-3  bg-[rgb(157,151,158,0.2)]">
+                <div className="flex justify-between items-center max-w-[1248px] m-auto">
                     <img src={Logo} alt="logo" className="w-28 h-13" />
                     <nav className="max-md:hidden">
                         <ul className="flex flex-row gap-10">
-                            {menuName.map((e) => (
+                            {menuName.map((e, index) => (
                                 <li key={e.id}>
                                     <Link
                                         to={e.to}
@@ -71,8 +72,12 @@ export default function Menu() {
                                         spy={true}
                                         duration={500}
                                         offset={-60}
-                                        className="cursor-pointer text-[#556987] text-base leading-6 hover:underline underline-offset-18 transition-all decoration-[#138CA1] "
-                                        activeClass="underline underline-offset-18 decoration-[#138CA1] font-semibold"
+                                        className={`cursor-pointer text-base leading-6 hover:underline underline-offset-18 transition-all decoration-[#138CA1]
+                                             ${index >= menuName.length - 3 ? "text-white" : "text-[#556987]"
+                                            }`}
+                                        activeClass={`underline underline-offset-18 decoration-[#138CA1] font-semibold
+                                             ${index >= menuName.length - 3 ? "text-white " : "text-[#556987]"
+                                            }`}
                                     >
                                         {e.li}
                                     </Link>
@@ -117,8 +122,8 @@ export default function Menu() {
                     </nav>
                 </div>
             </div>
-            <Element name="Home" className="h-120 flex items-center justify-center">
-                <h1 className="text-5xl">Home</h1>
+            <Element name="Home">
+                <Hero />
             </Element>
 
             <Element name="About" className="h-120 flex items-center justify-center">
