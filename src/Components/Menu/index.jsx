@@ -4,6 +4,7 @@ import MobiLogo from "../../assets/Menu_icon.svg"
 import { Element, Link, scroller } from "react-scroll";
 import Close from "../../assets/close.svg"
 import Hero from "../Hero";
+import WhoWeAre from "../WhoWeAre";
 
 
 export default function Menu() {
@@ -19,7 +20,7 @@ export default function Menu() {
                     smooth: true,
                     offset: 1,
                 });
-            }, 100); // 100 միլիվայրկյան ուշացում
+            }, 100);
         }
     }, []);
 
@@ -126,8 +127,8 @@ export default function Menu() {
                 <Hero />
             </Element>
 
-            <Element name="About" className="h-120 flex items-center justify-center">
-                <h2 className="text-4xl">About</h2>
+            <Element name="About">
+                <WhoWeAre />
             </Element>
 
             <Element name="Services" className="h-120 flex items-center justify-center">
