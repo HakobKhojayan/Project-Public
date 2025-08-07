@@ -7,16 +7,16 @@ export default function WhoWeAre() {
 
   return (
     <div className="m-auto max-w-[1440px] mt-38 px-4">
-      <section className="flex justify-between gap-18 max-w-[1213px] m-auto max-md:flex-wrap-reverse">
+      <section className="flex justify-between gap-18 max-md:gap-0 max-w-[1213px] m-auto max-md:flex-wrap-reverse">
 
-        <div className="md:w-1/2 mt-22">
+        <div className="md:w-1/2 mt-22 max-md:mt-8">
           <img
             src={WhoWeAreImage}
             alt="About"
             className="h-92"
           />
         </div>
-        <div className="md:w-1/2 flex flex-col gap-12 md:text-xl all">
+        <div className="md:w-1/2 flex flex-col gap-12 max-md:gap-7 md:text-xl all">
           <div className="mb-3 max-md:text-center">
             <Title title="Who We Are" />
           </div>

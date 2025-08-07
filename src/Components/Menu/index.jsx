@@ -5,6 +5,7 @@ import { Element, Link, scroller } from "react-scroll";
 import Close from "../../assets/close.svg"
 import Hero from "../Hero";
 import WhoWeAre from "../WhoWeAre";
+import Services from "../Service";
 
 
 export default function Menu() {
@@ -60,7 +61,7 @@ export default function Menu() {
 
     return (
         <div className=" m-auto">
-            <div className="border-b-2 border-[#556987] fixed w-full px-4 py-3  bg-[rgb(157,151,158,0.2)]">
+            <div className="w-full px-4 py-3 absolute">
                 <div className="flex justify-between items-center max-w-[1248px] m-auto">
                     <img src={Logo} alt="logo" className="w-28 h-13" />
                     <nav className="max-md:hidden">
@@ -131,8 +132,8 @@ export default function Menu() {
                 <WhoWeAre />
             </Element>
 
-            <Element name="Services" className="h-120 flex items-center justify-center">
-                <h2 className="text-4xl">Services</h2>
+            <Element name="Services">
+                <Services />
             </Element>
             <Element name="Testimonials" className="h-120 flex items-center justify-center">
                 <h2 className="text-4xl">Tesitmonials</h2>
