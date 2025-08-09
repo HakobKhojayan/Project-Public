@@ -10,7 +10,7 @@ export default function Services() {
                 <div className="mt-27 mb-22 m-auto w-20">
                     <Title title="Services" />
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+                <div className="grid grid-cols-1 gap-20 sm:grid-cols-1 md:grid-cols-2 justify-items-center lg:grid-cols-3">
                     {servicesData.map((service, e) => (
                         <ServiceCard key={e} icon={service.icon} title={service.title} items={service.items} />
                     ))}
