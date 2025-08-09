@@ -1,7 +1,7 @@
 import WhoWeAreImage from "../../assets/About.svg"
 import { whoWeAreData } from "../../datas/datas"
 import Title from "../Title/Title"
-import "./about.css"
+import "./WhoWeAre.css"
 
 export default function WhoWeAre() {
 
