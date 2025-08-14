@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+.swiper{
+    width: 970px;
+}
+
+.swiper-button-prev{
+    color: white !important;
+    left: 20px !important;
+}
