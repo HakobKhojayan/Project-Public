@@ -2,7 +2,7 @@ import "./serviceCard.css"
 export default function ServiceCard({ icon, title, items }) {
     return (
         <div className="w-91 h-90">
-            <div className="border border-[#F1F3FA] border-1 rounded-lg hover:border-0 hover:scale-110 hover:shadow-lg transition-transform transform hover:-translate-x-2 p-1">
+            <div className="border border-[#F1F3FA] border-1 rounded-lg hover:border-0 hover:scale-110 hover:shadow-lg transition-transform transform hover:-translate-x-2 p-4">
                 <div className="w-19 h-19 bg-[#138CA1] rounded-xl my-4 m-auto">
                     <img src={icon} className="px-3 py-3" />
                 </div>

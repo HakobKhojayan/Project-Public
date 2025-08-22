@@ -1,1 +1,20 @@
 @import "tailwindcss";
+
+.swiper {
+    width: 1000px !important;
+    margin: auto !important;
+}
+
+
+.swiper-slide {
+    display: flex !important;
+    justify-content: center !important;
+    margin-right: 20px !important;
+}
+
+@media (max-width: 1024px) {
+    .swiper {
+        width: 600px !important;
+        margin: auto !important;
+    }
+}
