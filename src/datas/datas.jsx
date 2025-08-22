@@ -1,6 +1,8 @@
 import ServiceCardOne from "../assets/serviceimg1.svg"
 import ServiceCardTwo from "../assets/serviceimg2.svg"
 import ServiceCardTree from "../assets/serviceimg3.svg"
+import ProfilPhoto from "../assets/profilPhoto.svg"
+import ProfilPhotoTwo from "../assets/profilPhoto2.svg"
 
 export const whoWeAreData = [
     {
@@ -53,5 +55,32 @@ export const servicesData = [
             'On-page SEO',
             'Off-page SEO',
         ],
+    },
+];
+
+export const testimonials = [
+    {
+        name: 'JANE BROWN',
+        image: ProfilPhoto,
+        text: 'Their team showed a very high standard of work in a much faster time, than I expected. High level of professionalism.',
+        stars: 5
+    },
+    {
+        name: 'JANE BROWN',
+        image: ProfilPhotoTwo,
+        text: '"Very fast delivery. Very satisfied with your work. I will definitely work with you in the future. Thank you."',
+        stars: 4,
+    },
+    {
+        name: 'JANE BROWN',
+        image: ProfilPhoto,
+        text: 'Their team showed a very high standard of work in a much faster time, than I expected. High level of professionalism.',
+        stars: 3,
+    },
+    {
+        name: 'JANE BROWN',
+        image: ProfilPhotoTwo,
+        text: 'Very fast delivery. Very satisfied with your work. I will definitely work with you in the future. Thank you.',
+        stars: 2,
     },
 ];

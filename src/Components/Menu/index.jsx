@@ -6,6 +6,7 @@ import Close from "../../assets/close.svg"
 import Hero from "../Hero";
 import WhoWeAre from "../WhoWeAre";
 import Services from "../Service";
+import Testimonials from "../Testimonials";
 
 
 export default function Menu() {
@@ -135,8 +136,8 @@ export default function Menu() {
             <Element name="Services">
                 <Services />
             </Element>
-            <Element name="Testimonials" className="h-120 flex items-center justify-center">
-                <h2 className="text-4xl">Tesitmonials</h2>
+            <Element name="Testimonials">
+                <Testimonials />
             </Element>
             <Element name="Why Us" className="h-120 flex items-center justify-center">
                 <h2 className="text-4xl">Why Us</h2>
