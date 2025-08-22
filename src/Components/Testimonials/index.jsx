@@ -7,18 +7,20 @@ import Title from "../Title/Title";
 import ImageTestimonials from "../../assets/testimon.svg";
 import SwiperButtonPrev from "../../assets/buttonPrev.svg";
 import SwiperButtonNext from "../../assets/buttonNext.svg";
+import ImageTestimonilasMobile from "../../assets/TestimonialsMobile.svg"
+import { useBackgroundImage } from "../../hooks/Window";
 
 export default function Testimonials() {
+    const bg = useBackgroundImage(ImageTestimonilasMobile, ImageTestimonials)
     return (
         <section className="overflow-hidden m-auto relative">
             <div className="mt-32 mb-22">
                 <Title title="Testimonials" />
             </div>
-            <div
-                className="h-135 flex w-full max-md:h-120 items-center"
-                style={{ backgroundImage: `url(${ImageTestimonials})` }}
+            <div className="h-135 flex w-full max-md:h-120 items-center bg-cover"
+                style={{ backgroundImage: `url(${bg})` }}
             >
-                <div className="w-262 m-auto max-w-[1082px] lg:w-[900px] relative">
+                <div className="w-262 m-auto max-w-[1082px]  relative">
                     <Swiper
                         modules={[Navigation]}
                         navigation={{
@@ -27,9 +29,9 @@ export default function Testimonials() {
                         }}
                         loop={true}
                         spaceBetween={20}
+                        slidesPerView={1}
                         breakpoints={{
-                            0: { slidesPerView: 1 },
-                            1024: { slidesPerView: 2 },
+                            1024: { slidesPerView: 2 }
                         }}
                     >
                         {testimonials.map((item, e) => (
@@ -65,16 +67,12 @@ export default function Testimonials() {
                         ))}
                     </Swiper>
                     <div
-                        className="custom-prev absolute left-[-60px] top-1/2 -translate-y-1/2 z-50 
-                       xl:left-[-50px] lg:left-[-40px] max-md:left-[-15px] 
-                       max-sm:-[-5px] cursor-pointer"
+                        className="w-7 h-7 custom-prev absolute top-1/2 left-0 right-100 lg:right-248 md:right-150 sm:right-110 botton-0 m-auto z-50 cursor-pointer"
                     >
                         <img src={SwiperButtonPrev} alt="prev" className="w-3 h-5" />
                     </div>
                     <div
-                        className="custom-next absolute right-[-20px] top-1/2 -translate-y-1/2 z-50 
-                       xl:right-[-10px] lg:right-[-10px] max-md:right-[85px] 
-                       max-sm:-[-5px] cursor-pointer"
+                        className="w-7 h-7 custom-next absolute top-1/2 left-108 lg:left-248 md:left-150 sm:left-115 right-0 botton-0 m-auto z-50 cursor-pointer"
                     >
                         <img src={SwiperButtonNext} alt="next" className="w-3 h-5" />
                     </div>
