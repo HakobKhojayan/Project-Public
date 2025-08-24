@@ -3,6 +3,10 @@ import ServiceCardTwo from "../assets/serviceimg2.svg"
 import ServiceCardTree from "../assets/serviceimg3.svg"
 import ProfilPhoto from "../assets/profilPhoto.svg"
 import ProfilPhotoTwo from "../assets/profilPhoto2.svg"
+import WhyUSIconOne from "../assets/WhyUSIcon1.svg"
+import WhyUSIconTwo from "../assets/WhyUSIcon2.svg"
+import WhyUSIconTree from "../assets/WhyUSIcon3.svg"
+import WhyUSIconFour from "../assets/WhyUSIcon4.svg"
 
 export const whoWeAreData = [
     {
@@ -82,5 +86,24 @@ export const testimonials = [
         image: ProfilPhotoTwo,
         text: 'Very fast delivery. Very satisfied with your work. I will definitely work with you in the future. Thank you.',
         stars: 2,
+    },
+];
+
+export const whyUSData = [
+    {
+        icon: WhyUSIconOne,
+        title: "Best in Development of Digital Products",
+    },
+    {
+        icon: WhyUSIconTwo,
+        title: "Fast turnaround and Quality Coding",
+    },
+    {
+        icon: WhyUSIconTree,
+        title: "Modern & Minimalistic Design Solutions",
+    },
+    {
+        icon: WhyUSIconFour,
+        title: "24/7 Online support & Communication",
     },
 ];

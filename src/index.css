@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+
+@theme {
+  --breakpoint-xxs: 30rem;
+  --breakpoint-xxss: 24rem;
+
+}
+
 .swiper {
     width: 1000px !important;
     margin: auto !important;
@@ -18,3 +25,4 @@
         margin: auto !important;
     }
 }
+

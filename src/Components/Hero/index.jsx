@@ -10,7 +10,7 @@ export default function Hero() {
         <div
             className="max-w-[1440px] m-auto xl:h-[806px] md:h-[500px] lg:h-[650px] md:bg-no-repeat md:bg-right md:bg-size-[65%_100%] lg:bg-size-[620px_100%] xl:bg-size-[750px_100%] md:bg-[url('/image.png')]"
         >
-            <div className="mx-auto md:px-4 lg:pl-4 xl:pl-37 md:pl-1 md:pt-48 max-md:mt-16">
+            <div className="mx-auto md:px-4 lg:pl-4 xl:pl-37 md:pl-1 md:pt-48 max-md:mt-9">
                 <div className="max-md:px-4">
                     <h1 className="text-2xl lg:text-4xl font-semibold text-gray-800 xl:text-5xl max-md:leading-[45px] every">
                         We convert your ideas<br />into live successful<br />projects!
@@ -32,7 +32,7 @@ export default function Hero() {
                 <img
                     src={MobileHeroImage}
                     alt="Illustration"
-                    className="md:hidden w-full max-md:h-[500px] max-sm:h-[375px]"
+                    className="md:hidden w-full max-md:h-125 max-sm:h-115 max-xxs:h-90"
                 />
 
             </div>

@@ -7,6 +7,7 @@ import Hero from "../Hero";
 import WhoWeAre from "../WhoWeAre";
 import Services from "../Service";
 import Testimonials from "../Testimonials";
+import WhyUs from "../WhyUs";
 
 
 export default function Menu() {
@@ -62,7 +63,7 @@ export default function Menu() {
 
     return (
         <div className=" m-auto">
-            <div className="w-full px-4 py-3 absolute">
+            <div className="w-full px-4 py-3 absolute max-md:static">
                 <div className="flex justify-between items-center max-w-[1248px] m-auto">
                     <img src={Logo} alt="logo" className="w-28 h-13" />
                     <nav className="max-md:hidden">
@@ -139,8 +140,8 @@ export default function Menu() {
             <Element name="Testimonials">
                 <Testimonials />
             </Element>
-            <Element name="Why Us" className="h-120 flex items-center justify-center">
-                <h2 className="text-4xl">Why Us</h2>
+            <Element name="Why Us">
+                <WhyUs />
             </Element>
             <Element name="Contact Us" className="h-240 flex items-center justify-center">
                 <h2 className="text-4xl">Contact Us</h2>
