@@ -6,7 +6,7 @@ import "./WhoWeAre.css"
 export default function WhoWeAre() {
 
   return (
-    <div className="m-auto max-w-[1440px] mt-38 px-4">
+    <div className="m-auto max-w-[1440px] mt-37 max-md:mt-15 px-4">
       <section className="flex justify-between gap-18 max-md:gap-0 max-w-[1213px] m-auto max-md:flex-wrap-reverse">
 
         <div className="md:w-1/2 mt-22 max-md:mt-8">
