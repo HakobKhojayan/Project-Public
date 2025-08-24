@@ -1,5 +1,5 @@
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation } from "swiper/modules";
+import { Autoplay, Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import { testimonials } from "../../datas/datas";
@@ -17,12 +17,12 @@ export default function Testimonials() {
             <div className="mt-32 mb-22">
                 <Title title="Testimonials" />
             </div>
-            <div className="h-135 flex w-full max-md:h-120 items-center bg-cover"
+            <div className="h-135 flex w-full max-xxss:overflow-hidden max-sm:overflow-hidden max-md:h-120 items-center bg-cover"
                 style={{ backgroundImage: `url(${bg})` }}
             >
-                <div className="w-262 m-auto max-w-[1082px]  relative">
+                <div className="w-262 max-xxss:w-full m-auto max-w-[1082px] relative">
                     <Swiper
-                        modules={[Navigation]}
+                        modules={[Navigation, Autoplay]}
                         navigation={{
                             prevEl: ".custom-prev",
                             nextEl: ".custom-next",
@@ -31,12 +31,14 @@ export default function Testimonials() {
                         spaceBetween={20}
                         slidesPerView={1}
                         breakpoints={{
+                            0: { autoplay: { delay: 3000 }, },
+                            385: { autoplay: false },
                             1024: { slidesPerView: 2 }
                         }}
                     >
                         {testimonials.map((item, e) => (
                             <SwiperSlide key={e}>
-                                <div className="bg-white w-117 lg:w-105 max-md:w-95 h-63 max-md:67 p-6 rounded-xl shadow-md flex flex-wrap gap-7">
+                                <div className="m-auto bg-white w-117 lg:w-105 max-md:w-95 max-xxss:w-75 h-63 max-md:h-67 p-6 max-sm:ml-16 max-xxss:ml-2 max-sm:w-86 rounded-xl shadow-md flex flex-wrap gap-7">
                                     <img
                                         src={item.image}
                                         alt={item.name}
@@ -67,12 +69,12 @@ export default function Testimonials() {
                         ))}
                     </Swiper>
                     <div
-                        className="w-7 h-7 custom-prev absolute top-1/2 left-0 right-100 lg:right-248 md:right-150 sm:right-110 botton-0 m-auto z-50 cursor-pointer"
+                        className="w-7 h-7 custom-prev absolute top-1/2 left-0 right-100 lg:right-248 md:right-150 sm:right-110 max-sm:right-122 botton-0 m-auto z-50 cursor-pointer max-xxss:hidden"
                     >
                         <img src={SwiperButtonPrev} alt="prev" className="w-3 h-5" />
                     </div>
                     <div
-                        className="w-7 h-7 custom-next absolute top-1/2 left-108 lg:left-248 md:left-150 sm:left-115 right-0 botton-0 m-auto z-50 cursor-pointer"
+                        className="w-7 h-7 custom-next absolute top-1/2 left-108 lg:left-248 md:left-150 sm:left-115 max-sm:left-66 right-0 botton-0 m-auto z-50 cursor-pointer max-xxss:hidden"
                     >
                         <img src={SwiperButtonNext} alt="next" className="w-3 h-5" />
                     </div>
