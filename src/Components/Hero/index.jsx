@@ -8,7 +8,7 @@ export default function Hero() {
 
     return (
         <div
-            className="max-w-[1440px] m-auto xl:h-[806px] md:h-[500px] lg:h-[650px] md:bg-no-repeat md:bg-right md:bg-size-[65%_100%] lg:bg-size-[620px_100%] xl:bg-size-[750px_100%] md:bg-[url('/image.png')]"
+            className="max-w-[1440px] m-auto xl:h-[720px] md:h-[500px] lg:h-[650px] md:bg-no-repeat md:bg-right md:bg-size-[65%_100%] lg:bg-size-[620px_100%] xl:bg-size-[750px_100%] md:bg-[url('/image.png')]"
         >
             <div className="mx-auto md:px-4 lg:pl-4 xl:pl-37 md:pl-1 md:pt-48 max-md:mt-9">
                 <div className="max-md:px-4">

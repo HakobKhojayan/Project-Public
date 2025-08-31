@@ -7,6 +7,9 @@ import WhyUSIconOne from "../assets/WhyUSIcon1.svg"
 import WhyUSIconTwo from "../assets/WhyUSIcon2.svg"
 import WhyUSIconTree from "../assets/WhyUSIcon3.svg"
 import WhyUSIconFour from "../assets/WhyUSIcon4.svg"
+import Address from "../assets/iconLocation.svg"
+import Message from "../assets/iconMessage.svg"
+import Phone from "../assets/iconPhonene.svg"
 
 export const whoWeAreData = [
     {
@@ -105,5 +108,29 @@ export const whyUSData = [
     {
         icon: WhyUSIconFour,
         title: "24/7 Online support & Communication",
+    },
+];
+
+export const contacts = [
+    {
+        id: 1,
+        title: "Address",
+        value: "54 Tumanyan St, Yerevan",
+        href: "https://www.google.com/maps/place/54+Tumanyan+St,+Yerevan",
+        icon: Address,
+    },
+    {
+        id: 2,
+        title: "E-mail",
+        value: "khojayan90@gmail.com",
+        href: "mailto:khojayan90@gmail.com",
+        icon: Message,
+    },
+    {
+        id: 3,
+        title: "Phone",
+        value: "+37455066562",
+        href: "tel:+37455066562",
+        icon: Phone,
     },
 ];
