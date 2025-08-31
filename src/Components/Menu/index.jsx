@@ -8,6 +8,7 @@ import WhoWeAre from "../WhoWeAre";
 import Services from "../Service";
 import Testimonials from "../Testimonials";
 import WhyUs from "../WhyUs";
+import ContactUs from "../ContactUs";
 
 
 export default function Menu() {
@@ -143,8 +144,8 @@ export default function Menu() {
             <Element name="Why Us">
                 <WhyUs />
             </Element>
-            <Element name="Contact Us" className="h-240 flex items-center justify-center">
-                <h2 className="text-4xl">Contact Us</h2>
+            <Element name="Contact Us">
+                <ContactUs />
             </Element>
         </div >
     );
