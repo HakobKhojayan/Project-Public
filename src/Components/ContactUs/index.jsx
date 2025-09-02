@@ -5,34 +5,34 @@ import { contacts } from "../../datas/datas";
 
 export default function ContactUs() {
   return (
-    <div>
-      <div className="mt-35 mb-7">
+    <div className="max-w-360 m-auto relative">
+      <div className="mt-35 mb-11 md:mb-30 sm:mb-96 xxss:mb-110 max-xxss:mb-110">
         <Title title="Contact Us" />
       </div>
       <div>
         <Map />
       </div>
       <div>
-        <div className="my-20 mx-6">
-          <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
-            {contacts.map(({ id, title, value, href, icon }) => (
+        <div className="my-23 m-auto flex justify-around items-center md:flex-row xxss:flex-col max-xxss:flex-col gap-10">
+          {contacts.map(({ id, title, value, href, icon }) => (
+            <div className="w-79 h-21">
               <a
                 key={id}
                 href={href}
                 target={title === "Address" ? "_blank" : "_self"}
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 cursor-pointer hover:opacity-80 transition"
+                className="flex items-center gap-3 cursor-pointer hover:opacity-80 transition"
               >
-                <div className="bg-[#138CA1] p-4 rounded-md text-white">
-                  <img src={icon} />
+                <div className="w-15 h-15 bg-[#138CA1] p-4 rounded-md text-white">
+                  <img src={icon} className="w-6 h-6" />
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg">{title}</h3>
                   <p className="text-gray-600">{value}</p>
                 </div>
               </a>
-            ))}
-          </div>
+            </div>
+          ))}
         </div>
       </div>
     </div>
