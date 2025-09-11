@@ -12,7 +12,7 @@ export default function WhyUs() {
                 </div>
                 <div className="flex flex-wrap justify-center max-xxs:justify-center mt-16 gap-8">
                     {whyUSData.map((item, e) => (
-                        <div key={e} className="w-65 h-45 max-sm:w-86 bg-[#F1F3FA] rounded-xl">
+                        <div key={e} className="w-65 h-45 max-sm:w-86 xxss:w-70 max-xxss:w-70 bg-[#F1F3FA] rounded-xl">
                             <div className="mt-5 flex justify-center">
                                 <img src={item.icon} />
                             </div>

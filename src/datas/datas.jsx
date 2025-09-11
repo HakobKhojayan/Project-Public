@@ -139,28 +139,16 @@ export const inputs = [
     {
         name: "phone",
         type: "tel",
-        placeholder: "Phone",
-        rules: {
-            required: "լռացրեք դաշտը",
-            pattern: { value: /^[0-9]+$/, message: "միայն թվեր" },
-        },
+        placeholder: "Phone"
     },
     {
         name: "reply_to",
         type: "email",
-        placeholder: "E-mail",
-        rules: { required: "լռացրեք դաշտը" },
+        placeholder: "E-mail"
     },
     {
         name: "message",
         type: "text",
-        placeholder: "Message",
-        rules: {
-            required: "լռացրեք դաշտը",
-            validate: (value) => {
-                const words = value.trim().split(/\s+/);
-                return words.length <= 30 || "30 բառից ոչ ավել";
-            },
-        },
+        placeholder: "Message"
     },
 ];
