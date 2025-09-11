@@ -16,7 +16,7 @@ export default function WhoWeAre() {
             className="h-92"
           />
         </div>
-        <div className="md:w-1/2 flex flex-col gap-12 max-md:gap-7 md:text-xl all">
+        <div className="m-auto md:w-1/2 flex flex-col gap-12 max-md:gap-7 md:text-xl all">
           <div className="mb-3 max-md:text-center">
             <Title title="Who We Are" />
           </div>

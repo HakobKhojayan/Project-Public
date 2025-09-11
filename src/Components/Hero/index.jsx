@@ -3,8 +3,14 @@ import MobileHeroImage from "../../assets/imageMobi.png"
 import "./hero.css";
 
 export default function Hero() {
-    const [isOpen, setIsOpen] = useState(false)
+    const [isOpen, setIsOpen] = useState(true)
 
+    const scrollToContact = () => {
+        const contactSection = document.getElementById("contact");
+        if (contactSection) {
+            contactSection.scrollIntoView({ behavior: "smooth" });
+        }
+    };
 
     return (
         <div
@@ -23,8 +29,8 @@ export default function Hero() {
                     </p>
 
                     <button
-                        onClick={() => setIsOpen(!isOpen)}
-                        className="bg-[#138CA1] text-white text-md px-6 py-3 rounded mt-6 lg:text-xl lg:px-10 lg:py-4 max-md:mt-8 md:text-xs every"
+                        onClick={scrollToContact}
+                        className="bg-[#138CA1] cursor-pointer text-white text-md px-6 py-3 rounded mt-6 lg:text-xl lg:px-10 lg:py-4 max-md:mt-8 md:text-xs every"
                     >
                         Contact Us
                     </button>
@@ -34,7 +40,6 @@ export default function Hero() {
                     alt="Illustration"
                     className="md:hidden w-full max-md:h-125 max-sm:h-115 max-xxs:h-90"
                 />
-
             </div>
         </div>
     );

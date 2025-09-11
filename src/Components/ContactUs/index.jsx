@@ -5,15 +5,15 @@ import { contacts } from "../../datas/datas";
 
 export default function ContactUs() {
   return (
-    <div className="max-w-360 m-auto relative">
-      <div className="mt-35 mb-11 md:mb-30 sm:mb-96 xxss:mb-110 max-xxss:mb-110">
+    <div id="contact" className="max-w-360 m-auto relative">
+      <div className="mt-35 max-xxss:mt-15 xl:mb-11 md:mb-30 sm:mb-96 xxss:mb-110 max-xxss:mb-115 mddd:mb-50">
         <Title title="Contact Us" />
       </div>
       <div>
         <Map />
       </div>
       <div>
-        <div className="my-23 m-auto flex justify-around items-center md:flex-row xxss:flex-col max-xxss:flex-col gap-10">
+        <div className="my-23 m-auto flex justify-around items-center md:flex-row xxss:flex-col max-xxss:flex-col gap-10 pl-10 max-xxss:my-15">
           {contacts.map(({ id, title, value, href, icon }) => (
             <div className="w-79 h-21">
               <a
