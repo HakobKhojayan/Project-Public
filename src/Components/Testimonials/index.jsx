@@ -14,10 +14,10 @@ export default function Testimonials() {
     const bg = useBackgroundImage(ImageTestimonilasMobile, ImageTestimonials)
     return (
         <section className="overflow-hidden m-auto relative">
-            <div className="mt-32 mb-22">
+            <div className="mt-32 mb-22 max-xxss:mt-23 max-xxss:mb-13">
                 <Title title="Testimonials" />
             </div>
-            <div className="h-135 flex w-full max-xxss:overflow-hidden max-sm:overflow-hidden max-md:h-120 items-center bg-cover"
+            <div className="h-135 flex w-full xxss:w-full max-xxss:overflow-hidden max-md:overflow-hidden max-sm:overflow-hidden max-md:h-120 items-center bg-cover"
                 style={{ backgroundImage: `url(${bg})` }}
             >
                 <div className="w-262 max-xxss:w-full m-auto max-w-[1082px] relative">
@@ -38,7 +38,7 @@ export default function Testimonials() {
                     >
                         {testimonials.map((item, e) => (
                             <SwiperSlide key={e}>
-                                <div className="m-auto bg-white w-117 lg:w-105 max-md:w-95 max-xxss:w-75 h-63 max-md:h-67 p-6 max-sm:ml-16 max-xxss:ml-2 max-sm:w-86 rounded-xl shadow-md flex flex-wrap gap-7">
+                                <div className="m-auto bg-white w-117 lg:w-105 max-md:w-95 md:w-95 max-xxss:w-75 xxss:w-75  h-63 max-md:h-67 p-6 max-sm:ml-16 max-xxss:ml-2 xxss:ml-30 max-sm:w-86 rounded-xl shadow-md flex flex-wrap gap-7">
                                     <img
                                         src={item.image}
                                         alt={item.name}
