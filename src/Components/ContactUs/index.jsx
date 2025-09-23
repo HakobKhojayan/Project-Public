@@ -6,18 +6,17 @@ import { contacts } from "../../datas/datas";
 export default function ContactUs() {
   return (
     <div id="contact" className="max-w-360 m-auto relative">
-      <div className="mt-35 max-xxss:mt-15 xl:mb-11 md:mb-30 sm:mb-96 xxss:mb-110 max-xxss:mb-115 mddd:mb-50">
+      <div className="mt-35 max-xxs:mt-20 max-md:mt-20 max-xxss:mt-15 xl:mb-11 md:mb-30 sm:mb-96 xxss:mb-110 max-xxss:mb-115 mddd:mb-50">
         <Title title="Contact Us" />
       </div>
       <div>
         <Map />
       </div>
       <div>
-        <div className="my-23 m-auto flex justify-around items-center md:flex-row xxss:flex-col max-xxss:flex-col gap-10 pl-10 max-xxss:my-15">
+        <div className="my-23 m-auto flex justify-around items-center md:flex-row xxss:flex-col max-xxss:flex-col gap-10 pl-10 max-xxss:my-15 max-xxs:my-9 max-lg:my-8 max-lg:mt-12">
           {contacts.map(({ id, title, value, href, icon }) => (
-            <div className="w-79 h-21">
+            <div key={id} className="w-79 h-21">
               <a
-                key={id}
                 href={href}
                 target={title === "Address" ? "_blank" : "_self"}
                 rel="noopener noreferrer"
