@@ -152,3 +152,37 @@ export const inputs = [
         placeholder: "Message"
     },
 ];
+
+export const footerMenu = [
+    {
+        id: 1,
+        to: "Home",
+        li: "Home"
+    },
+    {
+        id: 2,
+        to: "About",
+        li: "About Us"
+    },
+    {
+        id: 3,
+        to: "Services",
+        li: "Our Services"
+    },
+    {
+        id: 4,
+        to: "Testimonials",
+        li: "Testimonials"
+    },
+
+    {
+        id: 5,
+        to: "Why Us",
+        li: "Why Us"
+    },
+    {
+        id: 6,
+        to: "Contact Us",
+        li: "Contact Us"
+    },
+]

@@ -5,9 +5,9 @@ import Title from "../Title/Title";
 
 export default function WhyUs() {
     return (
-        <section className="mt-22">
+        <section className="mt-22 max-xxss:mt-13">
             <div className="max-w-[1440px] m-auto">
-                <div className="">
+                <div>
                     <Title title="Why US" />
                 </div>
                 <div className="flex flex-wrap justify-center max-xxs:justify-center mt-16 gap-8">
