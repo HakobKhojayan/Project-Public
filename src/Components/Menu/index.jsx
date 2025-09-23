@@ -3,12 +3,6 @@ import Logo from "../../assets/logo.png";
 import MobiLogo from "../../assets/Menu_icon.svg"
 import { Element, Link, scroller } from "react-scroll";
 import Close from "../../assets/close.svg"
-import Hero from "../Hero";
-import WhoWeAre from "../WhoWeAre";
-import Services from "../Service";
-import Testimonials from "../Testimonials";
-import WhyUs from "../WhyUs";
-import ContactUs from "../ContactUs";
 
 
 export default function Menu() {
@@ -127,26 +121,6 @@ export default function Menu() {
                     </nav>
                 </div>
             </div>
-            <Element name="Home">
-                <Hero />
-            </Element>
-
-            <Element name="About">
-                <WhoWeAre />
-            </Element>
-
-            <Element name="Services">
-                <Services />
-            </Element>
-            <Element name="Testimonials">
-                <Testimonials />
-            </Element>
-            <Element name="Why Us">
-                <WhyUs />
-            </Element>
-            <Element name="Contact Us">
-                <ContactUs />
-            </Element>
         </div >
     );
 }
